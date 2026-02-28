@@ -1,0 +1,36 @@
+body{
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+section{
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 4px 4px 1px 1px  rgb(0, 0, 0)
+
+}
+
+section img{
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+a{
+    display: block;
+    margin-top:10px;
+    text-align: center;
+    text-decoration: none;
+    color: #1a1a1a;
+}
+
+a:hover{
+    color: rgb(239, 95, 6);
+}
